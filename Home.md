@@ -50,3 +50,4 @@ End Goal: Side channel keylogger - Create a mobile web app that takes phone acce
 - guess desktop state from meta key presses
 - mouse movements?
 - change guess based on key combinations (lowercase a vs uppercase A)
+- build a synthetic dataset (text file -> synthetic sensor data)

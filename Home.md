@@ -28,7 +28,7 @@ End Goal: Side channel keylogger - Create a mobile web app that takes phone acce
 ## Collecting Data
 - dependent on what ml/statistics approach we're choosing
 - collect typing sample with full size keyboard
-- do we need multiple samples from different distances/angles? 
+- do we need multiple samples from different distances/angles? [Multivariable Time Series](https://people.stat.sc.edu/gregorkb/STAT_720_sp_2019/STAT_720_sp_2019_Lec_10.pdf)
 - central location of data
 ## Model Creation
 - find and pick ml/statistics approach

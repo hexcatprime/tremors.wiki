@@ -26,7 +26,7 @@ End Goal: Side channel keylogger - Create a mobile web app that takes phone acce
  - show realtime sensor data on webpage
  - save sensor data in some local file format/scheme
 ## Collecting Data
-- dependent on what ml/statistics approach we're choosing
+- dependent on what ml/statistics approach we're choosing [Arima & Sarima modeling explanation](https://people.stat.sc.edu/gregorkb/STAT_720_sp_2019/STAT_720_sp_2019_Lec_09.pdf)
 - collect typing sample with full size keyboard
 - do we need multiple samples from different distances/angles? [Multivariable Time Series](https://people.stat.sc.edu/gregorkb/STAT_720_sp_2019/STAT_720_sp_2019_Lec_10.pdf)
 - central location of data

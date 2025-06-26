@@ -27,7 +27,7 @@ End Goal: Side channel keylogger - Create a mobile web app that takes phone acce
  - save sensor data in some local file format/scheme
 ## Collecting Data
 - dependent on what ml/statistics approach we're choosing [Arima & Sarima modeling explanation](https://people.stat.sc.edu/gregorkb/STAT_720_sp_2019/STAT_720_sp_2019_Lec_09.pdf) [My School Deep Learning Class](https://cse.sc.edu/~foresta/csce790.html)
-- collect typing sample with full size keyboard
+- collect typing sample with full size keyboard [Stackover flow example of spell checker work](https://stackoverflow.com/questions/346757/how-do-spell-checkers-work)
 - do we need multiple samples from different distances/angles? [Multivariable Time Series](https://people.stat.sc.edu/gregorkb/STAT_720_sp_2019/STAT_720_sp_2019_Lec_10.pdf)
 - central location of data
 ## Model Creation
